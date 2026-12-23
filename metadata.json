@@ -1,0 +1,6 @@
+{
+  "name": "SIMORINA — Bangladeshi Ladies Three-Piece Boutique",
+  "description": "Mobile-first Bangladeshi ladies' three-piece e-commerce storefront featuring embroidered Lawn, Muslin, and Silk ensembles with WhatsApp checkout and Supabase admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
